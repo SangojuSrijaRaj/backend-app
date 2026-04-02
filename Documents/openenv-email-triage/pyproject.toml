@@ -1,0 +1,9 @@
+[project]
+name = "ai-customer-support"
+version = "0.1.0"
+description = "AI Customer Support OpenEnv"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "requests"
+]
